@@ -1,6 +1,6 @@
 cask "tatami" do
-  version "1.15.2"
-  sha256 "1c60c4171a6cf5492a7f806b5c166939f30151fede59cadb0ff662f99b745b0d"
+  version "1.16.0"
+  sha256 "11c868b0bd7eca88c9f3ab0c6d0615acfadc533395cd245489c3a0676e61e048"
 
   url "https://github.com/PangMo5/Tatami/releases/download/v#{version}/Tatami-#{version}.dmg"
   name "Tatami"
