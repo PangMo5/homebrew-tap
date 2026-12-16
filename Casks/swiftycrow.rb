@@ -1,6 +1,6 @@
 cask "swiftycrow" do
-  version "2.10.1"
-  sha256 "d0193cc0c08923ed065eba92d2397c374bf2d918668d38a8ea89729c3a2a329e"
+  version "2.11.0"
+  sha256 "96fe17e007d530917507acfdef1ccb383996c3209b6957011c7519aadb53c9d0"
 
   url "https://github.com/PangMo5/SwiftyCrow/releases/download/v#{version}/SwiftyCrow-#{version}.dmg"
   name "SwiftyCrow"
